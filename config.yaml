@@ -1,0 +1,14 @@
+params:
+  format: txt  # ply or txt
+  path: data/points/23841_points.txt
+  normals_path: data/normals/23841_normals.txt  # Used only for composing VG files.
+  out_path: out/output.vg  # /path/to/output.vg
+  init: farthest
+  with_normal: false
+
+  iteration: 100  # Maximum number of iterations.
+  samples: 100  # A key parameter for initialization.
+  beta: 0.05
+  threshold: 0.001
+
+  # python main.py config.yaml
